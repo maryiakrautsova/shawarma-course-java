@@ -79,5 +79,3 @@ public class ShawarmaHelpers {
         return false;
     }
 }
-
-
