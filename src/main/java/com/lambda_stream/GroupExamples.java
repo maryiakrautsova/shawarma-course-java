@@ -15,9 +15,11 @@ public class GroupExamples {
                 new Order(5L, "PAID", 540.90, "Bob")
         );
 
-        Map<String, List<Order>> collect = orders.stream().collect(Collectors.groupingBy(Order::getCustomer));
+        Map<String, List<Order>> collect = orders.stream()
+                .collect(Collectors.groupingBy(Order::getCustomer));
 
-        Map<String, Long> collect1 = orders.stream().collect(Collectors.groupingBy(Order::getCustomer, Collectors.counting()));
+        Map<String, Long> collect1 = orders.stream()
+                .collect(Collectors.groupingBy(Order::getCustomer, Collectors.counting()));
     }
 }
 
